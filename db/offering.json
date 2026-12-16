@@ -20,6 +20,11 @@
 "has_sub_offering":""
 },
 { 
+"id":"JOINT COMMISSION",
+"offering":"Joint commission",
+"has_sub_offering":""
+},
+{ 
 "id":"JOINT_COMMISSION",
 "offering":"Joint Commission",
 "has_sub_offering":""
@@ -30,8 +35,18 @@
 "has_sub_offering":""
 },
 { 
+"id":"NURING",
+"offering":"Nuring",
+"has_sub_offering":""
+},
+{ 
 "id":"NURSING",
 "offering":"Nursing",
+"has_sub_offering":""
+},
+{ 
+"id":"NURSNG",
+"offering":"Nursng",
 "has_sub_offering":""
 },
 { 
